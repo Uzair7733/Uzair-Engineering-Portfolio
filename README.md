@@ -24,7 +24,11 @@
 | 4 | [🛰 Lunar LinkNet.4 Constellation](#-lunar-linknet4-constellation) | STK/Astrogator | Orbital Mechanics | ✅ Complete |
 | 5 | [✈️ Dynamic Stall — NACA 2412](#%EF%B8%8F-dynamic-stall--naca-2412-airfoil) | Ansys Fluent | CFD | ✅ Complete |
 | 6 | [🏎 F1 AR Helmet Display System](#-f1-ar-helmet-display-system) | SE Lifecycle | Systems Engineering | ✅ Complete |
-| 7 | [🔭 3U CubeSat Feasibility Study](#-3u-cubesat-feasibility-study) | Research | Space Systems | ✅ Complete |
+| 7 | [🛰 Monte Carlo Simulation of Collision Risk in LEO Constellations](#-monte-carlo-simulation-of-collision-risk-in-leo-constellations) | MATLAB, Simulation | Engineering Models | ✅ Complete |
+| 8 | [🧪 Hydrogen Addition Effects on Ammonia/Air Ignition Delay](#-hydrogen-addition-effects-on-ammoniaair-ignition-delay) | Jupyter, Cantera | Propulsion | ✅ Complete |
+| 9 | [🛸 Autonomous Quadcopter Targeting](#-autonomous-quadcopter-targeting) | MATLAB, Simulink, GNC, Control Systems | Autonomous Systems | ✅ Complete |
+| 10 | [🔭 3U CubeSat Feasibility Study](#-3u-cubesat-feasibility-study) | Research | Space Systems | ✅ Complete |
+| 11 | [🧪 Chemical Rocket Propulsion](#-chemical-rocket-propulsion) | Design and Simulation | Propulsion | ⏳ Pending |
 
 ---
 
@@ -34,7 +38,7 @@
 | Attribute | Detail |
 |---|---|
 | **Objective** | Real-time detection of birds and drone prototypes using CNN |
-| **Accuracy** | 80% on test dataset |
+| **Accuracy** | 80% on custom dataset |
 | **Tools** | Python, TensorFlow, Google Colab, PyCharm |
 | **Award** | 🏆 Runner-Up — Best Thesis & Simulation Capstone Exhibition |
 
@@ -145,7 +149,52 @@ Lunar Link 4  →  48 phasing orbits →  TA = 360°
 - Integration and evaluation plan within the F1 operating environment
 
 ---
+## 🛰 Monte Carlo Simulation of Collision Risk in LEO Constellations
+**Course:** MECH 513 — Simulation Modeling and Experimentation · Colorado State University
 
+| Attribute | Detail |
+|---|---|
+| **Objective** | Quantify long-term orbital collision risks and close-approach statistics for LEO mega-constellations |
+| **Methodology** | Custom Monte Carlo simulation framework, sensitivity analyses, and literature cross-validation |
+| **Tools & Tech** | MATLAB |
+
+**Key Deliverables & Analysis:**
+- Custom Monte Carlo framework modeling constellation interaction within debris-populated orbital shells
+- Probabilistic tracking of close approaches (< 5 km) and critical collision thresholds (< 100 m) over extended operational horizons
+- Sensitivity analysis evaluating the impact of constellation scale, object density, and operational timeframes
+- Validation against published aerospace traffic safety studies to benchmark risk exposure modeling
+---
+## 🧪 Hydrogen Addition Effects on Ammonia/Air Ignition Delay
+**Course:** MECH 558 — Combustion · Colorado State University
+
+| Attribute | Detail |
+|---|---|
+| **Objective** | Evaluate zero-carbon fuel viability of ammonia/hydrogen ($NH_3$/$H_2$) combustion for power and propulsion |
+| **Methodology** | Kinetic simulation via constant-volume adiabatic reactor model, brute-force sensitivity analysis |
+| **Tools & Tech** | Cantera (Python/MATLAB) |
+
+**Key Deliverables & Analysis:**
+- Kinetic simulations across 13 temperature points ($1000\text{ K}$ to $1600\text{ K}$) at $\phi = 1.0$ and $10\text{ bar}$
+- Demonstrated a $62\times$ reduction in ignition delay time ($\tau$) at $1000\text{ K}$ for a $50/50$ $NH_3$/$H_2$ blend versus pure $NH_3$
+- Calculated global activation energy drop from $\approx 175\text{ kJ/mol}$ down to $\approx 168\text{ kJ/mol}$
+- Brute-force sensitivity analysis at $1200\text{ K}$ identifying a pathway shift from $NH_3$-$NO_x$ radicals to dominant $H + O_2 \rightleftharpoons O + OH$ chain-branching chemistry at $50\%$ $H_2$ enrichment
+---
+## 🛸 Autonomous Quadcopter Targeting
+**Course:** MECH 580B6 — Aerospace Guidance, Navigation and Control · Colorado State University
+
+| Attribute | Detail |
+|---|---|
+| **Objective** | Autonomously track and intercept moving targets within a 10 m radius in under 100 seconds |
+| **Methodology** | Cascaded PID control, Velocity-Field & ProNav laws, 9-axis sensor fusion |
+| **Tools & Tech** | MATLAB, Simulink, Adafruit Mini GPS STEMMA QT (IMU/GPS hardware spec modeling) |
+
+**Key Deliverables & Analysis:**
+- Engineered a complete 6-DOF GNC architecture in the NED frame for a "+"-configuration quadcopter
+- Integrated Velocity-Field and Proportional Navigation (ProNav) laws with custom-tuned cascaded PID control loops
+- Designed a Kalman Filter to eliminate severe 9-axis IMU biases and realistic GPS noise based on Adafruit hardware specs
+---
+
+---
 ## 🔭 3U CubeSat Feasibility Study
 **Organization:** Valles Marineris Int. Pvt. Ltd. · Research Internship · Jun–Jul 2022
 
@@ -156,18 +205,36 @@ Lunar Link 4  →  48 phasing orbits →  TA = 360°
 | **Payload** | Multispectral imaging camera |
 | **Outcome** | Demonstrated cost savings vs. custom-built satellite approach |
 
+**Key Work:**
+- Evaluated commercial-off-the-shelf (COTS) CubeSat dispensers, separation systems, and payload adapters to identify cost-effective alternatives to custom satellite integration hardware.
+- Conducted qualitative and quantitative tradespace analyses comparing key mechanical parameters, including ejection velocity, operating temperature, total structural mass, and payload capacity across 20+ dispenser systems.
+- Conceptualized a payload-agnostic modular nano-satellite deployer utilizing a radial mounting scheme to maximize volume efficiency and accommodate configurations from 0.5U to 3U.
+- Analyzed volumetric variations and structural mass trade-offs across aerospace-grade materials, evaluating 6061-T6/7075-T7 aluminum alloys, titanium, and carbon fiber composites to optimize strength-to-weight ratios.
 ---
 
 ## 🎓 Education
 
 | Degree | Institution | Period | GPA |
 |---|---|---|---|
-| **MEng — Aerospace Engineering** | Colorado State University | Jan 2025 – Jan 2027 | 3.55 |
+| **MEng — Aerospace Engineering** | Colorado State University | Jan 2025 – Jan 2027 | 3.6 |
+| **MBA — Operations Management** | UPES, India | Aug 2024 – May 2026 | 3.5 |
 | **BTech — Aerospace Engineering** | UPES, India | Aug 2018 – May 2023 | 3.0 |
 
 ---
 
 ## 💼 Professional Experience
+
+### Graduate Teaching Assistant  — MECH 207 · Colorado State University · Aug 2026 – Dec 2026
+- Facilitate lab operations and student instruction for 20 hours per week for the class, conducting weekly intro sessions, supervising experiments, and holding scheduled office hours.
+- Manage full-life cycle grading workflows for homework assignments, quizzes, and lab summaries, delivering detailed technical feedback and maintaining accurate grade tracking on Canvas.
+- Oversee hands on lab practical exams involving Arduino hardware and software, maintaining continuous hardware support and ensuring objective evaluation standards.
+- Coordinate directly with the lead instructor on course administration, including publishing revised solution sets, tracking student team allocations, and serving as backup lecture instructor when needed
+
+### Grader — MECH 519 · Colorado State University · Jan 2026 – May 2026
+- Evaluated weekly assignments, lab submissions, and coursework for 50+ students in accordance with rubrics established by the lead professor.
+- Provided technical mentorship on Systems Tool Kit (STK) software, assisting students with orbital mechanics modeling, assignment troubleshooting, and final project workflows.
+- Managed course grade records and conducted weekly performance syncs with the instructor to track student progress and address common learning gaps.
+- Leveraged prior completion of the course and deep familiarity with the syllabus to proactively guide students through complex orbital trajectory assignments.
 
 ### Technical Author — Airbus A220 · Capgemini · Nov 2023 – Nov 2024
 - Served as Technical Author and Quality Reviewer for A220 aircraft maintenance manuals
@@ -176,19 +243,21 @@ Lunar Link 4  →  48 phasing orbits →  TA = 360°
 - Worked within Airbus and Bombardier authoring toolchains (ArboText, SAP, Adobe Acrobat)
 
 ### Research Intern · Valles Marineris Int. Pvt. Ltd. · Jun 2022 – Jul 2022
-- Investigated off-the-shelf component options for a 3U multispectral CubeSat mission
-- Demonstrated significant cost reduction compared to custom-built satellite alternatives
+- Evaluated commercial-off-the-shelf (COTS) CubeSat dispensers, separation systems, and payload adapters to identify cost-effective alternatives to custom satellite integration hardware.
+- Conducted qualitative and quantitative tradespace analyses comparing key mechanical parameters, including ejection velocity, operating temperature, total structural mass, and payload capacity across 20+ dispenser systems.
+- Conceptualized a payload-agnostic modular nano-satellite deployer utilizing a radial mounting scheme to maximize volume efficiency and accommodate configurations from 0.5U to 3U.
+- Analyzed volumetric variations and structural mass trade-offs across aerospace-grade materials, evaluating 6061-T6/7075-T7 aluminum alloys, titanium, and carbon fiber composites to optimize strength-to-weight ratios
 
 ---
 
 ## 🛠 Technical Skills
 
 **Programming:** Python · MATLAB · C  
-**ML & Data:** TensorFlow · Jupyter · Google Colab · NumPy  
-**Aerospace & Simulation:** Ansys Fluent · GMAT · STK/Astrogator · CFD · FEA  
-**Documentation:** ArboText · SAP · Adobe Acrobat · LaTeX  
+**Frameworks:** TensorFlow · Jupyter · Google Colab · PyCharm · Cantera 
+**Aerospace & Simulation:** Ansys Fluent · GMAT · System Tool Kit · CFD · FEA  
+**Documentation:** ArboText · SAP · Adobe Acrobat · LaTeX · MS Excel & Word
 **Standards:** AS9100 · ISO · Publication Guidelines  
-
+**Soft Skills:** Leadership · Strategy · Business Development · Publication Guidelines
 ---
 
 <div align="center">
